@@ -17,6 +17,7 @@ En forlystelsespark fuld af små browserspil, lavet til (og sammen med) et barn.
 | ⛵ | [Havørnen](games/havoernen/) | 1 | Kaperfart i de danske farvande: sejl efter vinden, sigt med kanonerne (hældning, vind og krængning), opbring fremmede handelsskibe og sørøvere og tjen penge til nye kanoner og sejl – fra skibsdreng til admiral. |
 | 🐥 | [Over Vejen](games/over-vejen/) | 1 | Kom over vejen uden at blive dyttet af bilerne: ællingen skal hjem til mor and. Øver at forudsige trafikken med kig-hjælp, fodgængerfelt med lys, cykelstier og 10 baner. |
 | 🚆 | [Guldtoget](games/guldtoget/) | 1 | Styr et tog set skråt bagfra på 3–5 spor: skift spor i sidste øjeblik, når et tog kommer imod dig, dyt køerne væk og saml guldsække. Banerne bygges tilfældigt, mens man kører – altid til at gennemføre, og altid lige akkurat. |
+| 🛡️ | [Tank i Tågen](games/tank-i-taagen/) | 1 | Kør en tank oppefra gennem landsby, skov og by i tæt tåge: du ser kun det, der er frit udsyn til. Find fjenden før den finder dig, skyd når kanonen er ladt, og pas på skjulte miner. |
 
 ## Spil lokalt
 Dobbeltklik på `index.html` – det virker uden server og uden internet. Eller start en lille server i roden af repoet:
