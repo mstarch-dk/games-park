@@ -110,5 +110,15 @@ window.PARK_GAMES = [
     players: '1',
     keys: ['← → skift spor', '↑ ligeud', 'MELLEMRUM dyt', 'P pause'],
     added: '2026-11-24'
+  },
+  {
+    id: 'tank-i-taagen',
+    title: 'Tank i Tågen',
+    emoji: '🛡️',
+    color: '#5b7f4a',
+    tagline: 'Snig din tank gennem tågen, find fjenden før den finder dig – og skyd når kanonen er ladt!',
+    players: '1',
+    keys: ['↑ ↓ kør · ← → drej', 'A D kanontårn', 'MELLEMRUM skyd', 'X læg mine'],
+    added: '2026-11-29'
   }
 ];
